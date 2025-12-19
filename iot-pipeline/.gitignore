@@ -1,0 +1,8 @@
+esp32-emulator/venv/
+__pycache__/
+*.pyc
+
+backup.sql
+sensor_data.csv
+today_data.csv
+COMMANDS.md
